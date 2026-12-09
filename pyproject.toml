@@ -1,0 +1,24 @@
+[project]
+name = "sopel-cigarette-machine"
+version = "0.1.0"
+description = "An IRC cigarette machine plugin for Sopel"
+authors = [{ name = "Paige Thompson" }]
+readme = "README.md"
+requires-python = ">=3.9,<4"
+dependencies = ["sopel>=8.0,<9"]
+
+[project.entry-points."sopel.plugins"]
+cigserv = "sopel_cigarette_machine.plugin"
+
+[project.scripts]
+CIGSERV = "sopel_cigarette_machine.cli:main"
+
+[tool.poetry]
+packages = [{ include = "sopel_cigarette_machine" }]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+
+[build-system]
+requires = ["poetry-core>=2.0.0"]
+build-backend = "poetry.core.masonry.api"

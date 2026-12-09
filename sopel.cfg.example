@@ -1,0 +1,18 @@
+[core]
+# The command prefix is a regex, so a bare apostrophe is fine here.
+prefix = '
+help_prefix = '
+nick = CIGSERV
+host = irc.libera.chat
+port = 6697
+use_ssl = true
+owner = yournick
+# Outbound flood limiter: burst 120 lines, then 60 lines/second.
+flood_burst_lines = 120
+flood_refill_rate = 60
+flood_penalty_ratio = 0
+# Only load the cigarette machine (coretasks is always loaded by Sopel).
+enable =
+    cigserv
+channels =
+    "#yourchannel"
